@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A little birthday surprise, made with all my love for Amma."
+    />
+    <meta name="theme-color" content="#fff5f7" />
+    <title>For My Beautiful Amma</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="ambient" id="ambient" aria-hidden="true"></div>
+
+    <section class="welcome" id="welcome" aria-labelledby="welcome-title">
+      <div class="welcome-card">
+        <span class="welcome-flower" aria-hidden="true">✿</span>
+        <p class="eyebrow">A little surprise, made with love</p>
+        <h1 id="welcome-title">For My Beautiful <span>Amma</span> <span class="title-heart">♥</span></h1>
+        <p class="welcome-note">Today is all about celebrating you.</p>
+        <button class="button button-primary open-button" id="open-surprise" type="button">
+          Open Your Surprise <span aria-hidden="true">♡</span>
+        </button>
+        <span class="welcome-sparkle sparkle-one" aria-hidden="true">✧</span>
+        <span class="welcome-sparkle sparkle-two" aria-hidden="true">✦</span>
+      </div>
+    </section>
+
+    <main class="surprise" id="surprise" aria-hidden="true">
+      <header class="topbar">
+        <a class="wordmark" href="#home" aria-label="Back to the beginning">for amma <span>♥</span></a>
+        <span class="topbar-note">A day as lovely as you</span>
+      </header>
+
+      <section class="hero section-shell" id="home" aria-labelledby="birthday-title">
+        <div class="hero-copy">
+          <p class="eyebrow">The world is brighter with you in it</p>
+          <h2 id="birthday-title" tabindex="-1">Happy Birthday,<br /><span>Amma!</span> <span class="cake" aria-hidden="true">🎂</span></h2>
+          <p class="hero-note">
+            To the heart of our home, my first and forever love — this little
+            corner of the world is just for you.
+          </p>
+          <a class="button button-primary" href="#letter">A little note for you <span aria-hidden="true">↓</span></a>
+          <div class="hero-signoff">With all my love, always <span aria-hidden="true">♥</span></div>
+        </div>
+        <div class="portrait-wrap">
+          <span class="portrait-sparkle portrait-sparkle-one" aria-hidden="true">✦</span>
+          <span class="portrait-sparkle portrait-sparkle-two" aria-hidden="true">✧</span>
+          <figure class="portrait-frame">
+            <img src="images/amma.jpg" alt="A cherished photo of Amma" />
+            <figcaption>My favourite person, always <span aria-hidden="true">♡</span></figcaption>
+          </figure>
+          <span class="portrait-flower" aria-hidden="true">✿</span>
+        </div>
+        <a class="scroll-cue" href="#letter" aria-label="Scroll to Amma's birthday letter">
+          <span aria-hidden="true">↓</span>
+        </a>
+      </section>
+
+      <section class="letter-section section-shell" id="letter" aria-labelledby="letter-title">
+        <div class="section-heading">
+          <p class="eyebrow">From my heart to yours</p>
+          <h2 id="letter-title">A letter for <span>Amma</span></h2>
+          <span class="heading-flourish" aria-hidden="true">⌁ ♥ ⌁</span>
+        </div>
+        <article class="letter-card">
+          <span class="letter-corner letter-corner-one" aria-hidden="true">✿</span>
+          <span class="letter-corner letter-corner-two" aria-hidden="true">✿</span>
+          <p class="letter-greeting">My dearest Amma,</p>
+          <div class="letter-copy" id="letter-copy" aria-live="polite" aria-label="Birthday letter"></div>
+          <span class="typing-cursor" id="typing-cursor" aria-hidden="true"></span>
+          <p class="letter-signoff">All my love, today and every day,<br /><span>Your loving daughter</span> <span aria-hidden="true">♥</span></p>
+          <button class="text-button" id="show-letter" type="button">Read the whole letter</button>
+        </article>
+      </section>
+
+      <section class="gift-section section-shell" id="gift" aria-labelledby="gift-title">
+        <div class="section-heading">
+          <p class="eyebrow">There is one more little thing…</p>
+          <h2 id="gift-title">A gift, just for <span>you</span></h2>
+          <p class="section-subtitle">A little box, with a whole lot of love inside.</p>
+        </div>
+        <button class="gift-button" id="gift-button" type="button" aria-expanded="false" aria-controls="gift-message">
+          <span class="gift-hint" id="gift-hint">Tap to open your gift</span>
+          <span class="gift-box" aria-hidden="true">
+            <span class="gift-lid"><span class="gift-bow"></span></span>
+            <span class="gift-body"><span class="gift-ribbon"></span></span>
+          </span>
+        </button>
+        <div class="gift-message" id="gift-message" aria-live="polite" hidden>
+          <span class="gift-message-heart" aria-hidden="true">♥</span>
+          <p>Your hugs are my safest place, your smile is my sunshine, and your love is my greatest gift.</p>
+          <span class="gift-message-foot">I love you so, so much, Amma.</span>
+        </div>
+        <a class="button button-soft" href="#finale">One last thing <span aria-hidden="true">↓</span></a>
+      </section>
+
+      <section class="finale" id="finale" aria-labelledby="finale-title">
+        <span class="finale-heart finale-heart-one" aria-hidden="true">♥</span>
+        <span class="finale-heart finale-heart-two" aria-hidden="true">♡</span>
+        <span class="finale-heart finale-heart-three" aria-hidden="true">♥</span>
+        <div class="finale-content">
+          <p class="eyebrow">My wish for you, today and always</p>
+          <h2 id="finale-title">I Love You Amma <span>Forever</span> <span aria-hidden="true">♥</span></h2>
+          <p>May your year be filled with the same warmth and happiness you give to everyone around you.</p>
+          <a class="button button-light" href="#home">Back to the beginning <span aria-hidden="true">↑</span></a>
+        </div>
+      </section>
+
+      <footer class="footer">Made with endless love for Amma <span aria-hidden="true">♥</span></footer>
+    </main>
+  </body>
+</html>
